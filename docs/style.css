@@ -36,3 +36,45 @@ html{
   font-size: 62.5%;
 }
 
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "Outfit";
+  font-weight: 400;
+}
+
+p{
+  font-size: 1.6rem;
+}
+
+ul,ol,.card__description{
+  font-size: 1.3rem;
+}
+
+h1,h2{
+  font-family: "Young serif",sans-serif;
+  letter-spacing: 1px;
+  font-weight: 400;
+}
+
+h1{
+  font-size: 3rem;
+}
+
+h2{
+  font-size: 2rem;
+}
+
+
+.card__instruction-list--bold,.card__preparation-list--bold{
+  font-weight: 600;
+}
+
+
+.card__preparation-heading{
+  font-weight: 700;
+}
