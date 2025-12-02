@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
   <link rel="preload" href="./fonts/outfit-v15-latin-600.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="./fonts/outfit-v15-latin-700.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="./fonts/young-serif-v2-latin-regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./fonts/outfit-v15-latin-regular.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="./fonts/young-serif-v2-latin-regular.woff2 as=" as="font" type="font/woff2" crossorigin />
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
   <link rel="stylesheet" href="./style.css">
@@ -20,117 +20,140 @@
 </head>
 <body>
     <div class="card">
-      <img src="" alt="" class="card__image">
+    
 
-      <h1 class="card__title">
-        Simple Omelette Recipe
-      </h1>
+    
+      <img  src="./assets/images/image-omelette.jpeg" alt="" class="card__image">
+      <!-- <div class="hidden"> -->
+        <h1 class="card__title">
+          Simple Omelette Recipe
+        </h1>
 
-      <p class="card__description">
-      An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
-      to perfection, optionally filled with your choice of cheese, vegetables, or meats.
-      </p>
-
-      <div class="card__preparation">
-        <p class="card__preparation-heading">
-          Preparation time
+        <p class="card__description">
+        An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
+        to perfection, optionally filled with your choice of cheese, vegetables, or meats.
         </p>
 
-        <ul class="card__preparation-list">
-          <li> <span class="card__preparation-list--bold" >Total</span>: Approximately 10 minutes</li>
-          <li> <span class="card__preparation-list--bold">Preparation</span>: 5 minutes</li>
-          <li> <span class="card__preparation-list--bold">Cooking</span>: 5 minutes</li>
+        <div class="card__preparation">
+          <p class="card__preparation-heading">
+            Preparation time
+          </p>
+
+          <ul class="card__preparation-list">
+            <li> <span class="card__preparation-list--bold" >Total</span>: Approximately 10 minutes</li>
+            <li> <span class="card__preparation-list--bold">Preparation</span>: 5 minutes</li>
+            <li> <span class="card__preparation-list--bold">Cooking</span>: 5 minutes</li>
+          </ul>
+        </div>
+
+
+        <h2 class="card__ingredients-heading">
+          Ingredients
+        </h2>
+        
+        <ul class="card__ingredients-list">
+          <li>2-3 large eggs</li>
+          <li>Salt, to taste</li>
+          <li>Pepper, to taste</li>
+          <li>1 tablespoon of butter or oil</li>
+          <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
         </ul>
-      </div>
 
+        <hr>
 
-      <h2 class="card__ingredients-heading">
-        Ingredients
-      </h2>
-      
-      <ul class="card__ingredients-list">
-        <li>2-3 large eggs</li>
-        <li>Salt, to taste</li>
-        <li>Pepper, to taste</li>
-        <li>1 tablespoon of butter or oil</li>
-        <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
-      </ul>
+        <h2 class="card__instructions-heading">
+          Instructions
+        </h2>
 
-      <hr>
+        <ol class="card__instructions-list">
+          <li>
+            <span class="card_instructions-row">
+              <span class="card__instruction-list--bold">Beat the eggs</span>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. 
+              You can add a tablespoon of water or milk for a fluffier texture.
+            </span>
 
-      <h2 class="card__instructions-heading">
-        Instructions
-      </h2>
+          </li>
 
-      <ol class="card__instructions-list">
-        <li>
-          <span class="card__instruction-list--bold">Beat the eggs</span>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. 
-          You can add a tablespoon of water or milk for a fluffier texture.
-        </li>
+          <li>
+            <span class="card_instructions-row">
+              <span class="card__instruction-list--bold">Heat the pan</span> : Place a non-stick frying pan over medium heat and add butter or oil.
+            </span>
+          </li>
 
-        <li>
-          <span class="card__instruction-list--bold">Heat the pan</span> : Place a non-stick frying pan over medium heat and add butter or oil.
-        </li>
+          <li>
+            <span class="card_instructions-row">
+              <span class="card__instruction-list--bold">Cook the omelette</span>
+              : Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure 
+              the eggs evenly coat the surface.
+            </span>
 
-        <li>
-          <span class="card__instruction-list--bold">Cook the omelette</span>
-          : Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure 
-          the eggs evenly coat the surface.
-        </li>
+          </li>
 
-        <li>
-          <span class="card__instruction-list--bold">Add fillings (optional)</span>
-          : When the eggs begin to set at the edges but are still slightly runny in the 
-          middle, sprinkle your chosen fillings over one half of the omelette.
-        </li>
+          <li>
+            <span class="card_instructions-row">
+              <span class="card__instruction-list--bold">Add fillings (optional)</span>
+              : When the eggs begin to set at the edges but are still slightly runny in the 
+              middle, sprinkle your chosen fillings over one half of the omelette.
+            </span>
 
-        <li>
-          <span class="card__instruction-list--bold">
-            Fold and serve
-          </span>
-          : As the omelette continues to cook, carefully lift one edge and fold it over the 
-          fillings. Let it cook for another minute, then slide it onto a plate.
-        </li>
+          </li>
 
-        <li>
-          <span class="card__instruction-list--bold">
-            Enjoy
-          </span>
-          : Serve hot, with additional salt and pepper if needed.
-        </li>
+          <li>
+            <span class="card_instructions-row">
+                <span class="card__instruction-list--bold">
+                Fold and serve
+              </span>
+              : As the omelette continues to cook, carefully lift one edge and fold it over the 
+              fillings. Let it cook for another minute, then slide it onto a plate.          
+            </span>
 
-      </ol>
+          </li>
 
-      <hr>
+          <li>
+            <span class="card_instructions-row">
+              <span class="card__instruction-list--bold">
+                Enjoy
+              </span>
+              : Serve hot, with additional salt and pepper if needed.
+            </span>
 
-      <h2 class="card__nutrition-heading">
-        Nutrition
-      </h2>
+          </li>
 
-      <p class="card__nutrition-description">
-        The table below shows nutritional values per serving without the additional fillings.
-      </p>
+        </ol>
 
-      <table class="card__nutrition-list">
-        <tr>
-          <td>Calories</td>
-          <td>277kcal</td>
-        </tr>
-        <tr>
-          <td>Carbs</td>
-          <td>0g</td>
-        </tr>
-        <tr>
-          <td>Protein</td>
-          <td>20g</td>
-        </tr>
-        <tr>
-          <td>Fat</td>
-          <td>22g</td>
-        </tr>
-      </table>
-      
-  
+        <hr>
+
+        <h2 class="card__nutrition-heading">
+          Nutrition
+        </h2>
+
+        <p class="card__nutrition-description">
+          The table below shows nutritional values per serving without the additional fillings.
+        </p>
+
+        <table class="card__nutrition-list">
+          <tr>
+            <td>Calories</td>
+            <td class="card__nutrition-row-2">277kcal</td>
+          </tr>
+          <tr>
+            <td>Carbs</td>
+            <td class="card__nutrition-row-2">0g</td>
+          </tr>
+          
+          <tr>
+            <td>Protein</td>
+            <td class="card__nutrition-row-2"> 20g</td>
+          </tr>
+          
+          <tr>
+            <td>Fat</td>
+            <td class="card__nutrition-row-2 card__nutrition-row-2--no-border">22g</td>
+          </tr>
+        </table>
+        
+    
+      <!-- </div> -->
   </div>
 
 
