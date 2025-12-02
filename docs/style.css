@@ -13,7 +13,7 @@
   font-family: 'Outfit';
   font-style: normal;
   font-weight: 400;
-  src: url('../fonts/outfit-v15-latin-regular.woff2') format('woff2'); 
+  src: url('./fonts/outfit-v15-latin-regular.woff2') format('woff2'); 
 }
 /* outfit-600 - latin */
 @font-face {
@@ -21,7 +21,7 @@
   font-family: 'Outfit';
   font-style: normal;
   font-weight: 600;
-  src: url('../fonts/outfit-v15-latin-600.woff2') format('woff2'); 
+  src: url('./fonts/outfit-v15-latin-600.woff2') format('woff2'); 
 }
 /* outfit-700 - latin */
 @font-face {
@@ -29,6 +29,10 @@
   font-family: 'Outfit';
   font-style: normal;
   font-weight: 700;
-  src: url('../fonts/outfit-v15-latin-700.woff2') format('woff2'); 
+  src: url('./fonts/outfit-v15-latin-700.woff2') format('woff2'); 
+}
+
+html{
+  font-size: 62.5%;
 }
 
